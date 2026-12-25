@@ -1,0 +1,11 @@
+{
+  "name": "arabic-party-utils",
+  "version": "1.0.0",
+  "description": "Small utilities for Arabic party games: answer normalization, room codes, and fair turn rotation.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "keywords": ["arabic", "party-game", "normalize", "room-code"]
+}
